@@ -1,4 +1,4 @@
-> _[[Home]]_ / _[[Data]]_ / _[[Data.Linq]]_
+> _[[Home]]_ / _[[Data]]_ / _[Linq](Data.Linq)_
 
 ### How to configure a data provider 
 
