@@ -1,4 +1,4 @@
-> [[Home]] / [[Aspects]]
+> _[[Home]]_ / _[[Aspects]]_
 
 This aspect helps to collect statistical information for the members it is applied to.
 
