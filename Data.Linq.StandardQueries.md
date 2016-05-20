@@ -1,3 +1,5 @@
+> _[[Home]]_ / _[[Data]]_ / _[Linq](Data.Linq)_
+
 Select Many (old style join)
 ---
 ```c#
