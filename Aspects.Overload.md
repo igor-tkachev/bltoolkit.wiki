@@ -1,4 +1,4 @@
-> [[Home]] / [[Aspects]]
+> _[[Home]]_ / _[[Aspects]]_
 
 This aspect simplifies method overloading. **Note** the OverloadAspect is not compatible with other type builders that generate a method body. If you apply them along with the OverloadAspect to an abstract method, they will be igored.
 
