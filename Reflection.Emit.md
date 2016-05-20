@@ -1,4 +1,4 @@
-> [[Home]]
+> _[[Home]]_
 
 ## EmitHelper in action 
 
