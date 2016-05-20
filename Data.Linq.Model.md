@@ -1,5 +1,7 @@
 > _[[Home]]_ / _[[Data.Linq]]_
 
+### High Level Vision, Global Architecture Strategy & Concept Model Design
+
 BLToolkit is not a traditional ORM tool. Traditional ORMs provide two features in one: Data Mapping and Entity Services. Data Mapping is responsible for data access and mapping relational data to/from object model. Entity Services create an illusion that database does not exist at all, but objects are magically stored in and retrieved from some persistent storage. Entity Services usually provide change tracking, object identity, caching, validation, etc. Let's call this kind of ORM _Heavy ORM_ and ORM providing Data Mapping only _Lightweight ORM_. BLToolkit is Lightweight ORM, so you will not find here:
 
 * Lazy loading.
