@@ -9,10 +9,10 @@ Use this [demo project](https://github.com/igor-tkachev/bltoolkit/tree/master/De
 * [Data Model Creation](Data.Linq.DataModel)
 * [Quick Start](Data.Linq.QuickStart)
 
-* Standard Queries
-* Associations
-* Inheritance
-* Standard .NET Framework functions
-* BLToolkit Linq Extensions
+* [Standard Queries](Data.Linq.StandardQueries)
+* [Associations](Data.Linq.Associations)
+* [Inheritance](Data.Linq.Inheritance)
+* [Standard .NET Framework functions](Data.Linq.Functions)
+* [BLToolkit Linq Extensions](Data.Linq.Extensions)
 
-* Silverlight support
+* [Silverlight support](Data.Linq.Silverlight)
