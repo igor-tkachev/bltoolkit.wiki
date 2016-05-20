@@ -1,5 +1,7 @@
 > _[[Home]]_ / _[[Data]]_ / _[Linq](Data.Linq)_
 
+### Standard .NET Framework functions
+
 BLToolkit Linq provider supports about four hundred standard .NET Framework functions including string, datetime, math, convert, language specific, etc functions. If some function does not have exact analogue in SQL, it's implemented as a specific for particular database server algorithm. See a few examples below.
 
 Here the Length property has exact implementation in SQL:
