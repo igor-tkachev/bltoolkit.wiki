@@ -1,4 +1,4 @@
-> _[[Home]]_ / _[[Linq]]_
+> _[[Home]]_ / _[[Data]]_
 
 Use this [demo project](https://github.com/igor-tkachev/bltoolkit/tree/master/Demo/Linq/Demo) to play with BLToolkit Linq provider.
 
