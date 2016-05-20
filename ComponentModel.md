@@ -1,3 +1,3 @@
 > [[Home]]
 
-* ObjectBinder
+* [[ObjectBinder]]
