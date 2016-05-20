@@ -1,4 +1,4 @@
-> [[Home]] / [[Aspects]]
+> _[[Home]]_ / _[[Aspects]]_
 	
 This attribute allows checking a virtual or abstract method parameter if it is null at runtime. BLToolkit type builder will override methods with NotNull parameters and emit code for checking null value at the beginning of the method.
 
