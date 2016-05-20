@@ -25,6 +25,6 @@ for collections
 | BLToolkit.ComponentModel | ISortable |
 | BLToolkit.EditableObjects | IEditable |
 
-* EditableObject
-* Accept and Reject changes
-* IsDirty flag
+* [[EditableObject]]
+* [[Accept and Reject changes]]
+* [[IsDirty flag]]
