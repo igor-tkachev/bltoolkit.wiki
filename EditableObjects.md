@@ -1,4 +1,4 @@
-> [[Home]]
+> _[[Home]]_
 
 The EditableObjects namespace contains classes that can help you to make your object model editable. That means your objects will support the following list of standard and BLToolkit interfaces:
 
@@ -25,6 +25,6 @@ for collections
 | BLToolkit.ComponentModel | ISortable |
 | BLToolkit.EditableObjects | IEditable |
 
-* [[EditableObject]]
-* [[Accept and Reject changes]]
-* [[IsDirty flag]]
+* [EditableObject](EditableObjects.EditableObject)
+* [Accept and Reject changes](EditableObjects.AcceptRejectChanges)
+* [IsDirty flag](EditableObjects.IsDirty)
