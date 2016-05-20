@@ -17,7 +17,7 @@ public abstract class MyClass
 
 Object Binder. Add Business Objects' native purity and flexibility to your ASP.NET and WinForms applications.
 
-### Data
+### [[Data]]
 
 High-level, data provider independent wrapper for ADO.NET.
 
@@ -29,15 +29,17 @@ using (DbManager db = new DbManager())
         .ExecuteList<Person>();
 ```
 
-### Data.Linq
+### [[Data.Linq]]
 
 Linq provider for numerous databases.
 
 ```c#
-from c in db.Customer where c.ContactName.Length > 5 select c.ContactName;
+from c in db.Customer
+where c.ContactName.Length > 5
+select c.ContactName;
 ```
 
-### DataAccess
+### [[DataAccess]]
 
 Data Access Layer. Got bored of writing the same data access code over and over again? Now you are saved from being just a coding machine!
 
@@ -51,7 +53,7 @@ public abstract class PersonAccessor : DataAccessor
     public abstract List<Person> GetPersonListByLastName(string @lastName);
 ```
 
-### EditableObjects
+### [[EditableObjects]]
 
 Set of base classes to build custom object hierarchies. The EditableObject and EditableList classes support such methods as AcceptChanges, RejectChanges, flag IsDirty, and PropertyChanged.
 
@@ -67,15 +69,15 @@ obj.FirstName = "Tester";
 obj.AcceptChanges();
 ```
 
-### Mapping
+### [[Mapping]]
 
 High performance object mapper will help you build your own ORM.
 
-### Reflection
+### [[Reflection]]
 
 The TypeAccessor class allows to avoid slowness of Reflection and gain incredible performance of applications working with types dynamically.
 
-### Reflection.Emit
+### [[Reflection.Emit]]
 
 The EmitHelper class - emit with a human face.
 
@@ -94,6 +96,6 @@ emit
     ;
 ```
 
-### TypeBuilder
+### [[TypeBuilder]]
 
 Extensible run-time class generator.
