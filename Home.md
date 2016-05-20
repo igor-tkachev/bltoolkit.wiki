@@ -55,7 +55,7 @@ public abstract class PersonAccessor : DataAccessor
 
 ### [[EditableObjects]]
 
-Set of base classes to build custom object hierarchies. The EditableObject and EditableList classes support such methods as AcceptChanges, RejectChanges, flag IsDirty, and PropertyChanged.
+Set of base classes to build custom object hierarchies. The _EditableObject_ and _EditableList_ classes support such methods as _AcceptChanges_, _RejectChanges_, flag _IsDirty_, and _PropertyChanged_.
 
 ```c#
 public abstract class TestObject : EditableObject<TestObject>
@@ -75,11 +75,11 @@ High performance object mapper will help you build your own ORM.
 
 ### [[Reflection]]
 
-The TypeAccessor class allows to avoid slowness of Reflection and gain incredible performance of applications working with types dynamically.
+The _TypeAccessor_ class allows to avoid slowness of Reflection and gain incredible performance of applications working with types dynamically.
 
 ### [[Reflection.Emit]]
 
-The EmitHelper class - emit with a human face.
+The _EmitHelper_ class - emit with a human face.
 
 ```c#
 emit
