@@ -1,4 +1,4 @@
-> [[Home]] / [[EditableObjects]]
+> _[[Home]]_ / _[[EditableObjects]]_
 
 **EditableObject** is an object that provides functionality to commit and rollback changes to itself. After verifying the accuracy of changes made to the object, you can accept the changes using the **AcceptChanges** method of the object, which will set the **Current** field values to be the **Original** values. The **RejectChanges** method rejects all changes made to the object since **AcceptChanges** was last called. The **IsDirty** property gets a value that indicates whether the object has changed.
 
