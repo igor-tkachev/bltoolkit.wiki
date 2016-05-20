@@ -11,6 +11,6 @@ All BLToolkit aspects are implemented as attributes and have to be applied to ab
 
 Cache aspect
 
-* [[CacheAspect]]
+* [Cache Aspect](Aspects.Cache)
 * [[NoCacheAttribute]]
 * [[ClearCacheAspect]]
