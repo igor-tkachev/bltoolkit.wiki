@@ -6,7 +6,7 @@ Use this [demo project](https://github.com/igor-tkachev/bltoolkit/tree/master/De
 
 * [How to configure a data provider](Data.Linq.Config)
 * [DataContext](Data.Linq.DataContext)
-* Data Model Creation
+* [Data Model Creation](Data.Linq.DataModel)
 * Quick Start
 
 * Standard Queries
