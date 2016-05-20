@@ -1,4 +1,4 @@
-> [[Home]] / [[EditableObjects]]
+> _[[Home]]_ / _[[EditableObjects]]_
 
 The **IsDirty** property gets a value that indicates whether the object has changed.
 
