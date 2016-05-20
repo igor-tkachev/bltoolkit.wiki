@@ -1,6 +1,6 @@
 > _[[Home]]_ / _[[Data]]_
 
-The **ExecuteScalarList** method executes the query and returns a list of values of the specified column of the every row in the resultset returned by the query. Other columns are ignored.
+The **ExecuteScalarList** method executes a query and returns a list of values of the specified column of the every row in the resultset returned by the query. Other columns are ignored.
 
 ExecuteScalarList.cs
 
