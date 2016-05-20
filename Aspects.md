@@ -5,7 +5,7 @@ All BLToolkit aspects are implemented as attributes and have to be applied to ab
 * [Async Aspect](Aspects.Async)
 * [Counter Aspect](Aspects.Counter)
 * [Logging Aspect](Aspects.Log)
-* [[MixinAspect]]
+* [Mixin Aspect](Aspects.Mixin)
 * [[NotNullAttribute]]
 * [[OverloadAspect]]
 
