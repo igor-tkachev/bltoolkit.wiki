@@ -1,4 +1,4 @@
-> [[Home]] / [[Aspects]]
+> _[[Home]]_ / _[[Aspects]]_
 
 A mixin is a... well, [Wiki](http://en.wikipedia.org/wiki/Mixin) describes it much better.
 
