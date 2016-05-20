@@ -1,0 +1,18 @@
+> [[Home]]
+
+Use this [demo project](https://github.com/igor-tkachev/bltoolkit/tree/master/Demo/Linq/Demo) to play with BLToolkit Linq provider.
+
+* High Level Vision, Global Architecture Strategy & Concept Model Design
+
+* How to configure a data provider
+* DataContext
+* Data Model Creation
+* Quick Start
+
+* Standard Queries
+* Associations
+* Inheritance
+* Standard .NET Framework functions
+* BLToolkit Linq Extensions
+
+* Silverlight support
