@@ -13,7 +13,7 @@ public abstract class MyClass
     {
 ```
 
-### ComponentModel
+### [[ComponentModel]]
 
 Object Binder. Add Business Objects' native purity and flexibility to your ASP.NET and WinForms applications.
 
