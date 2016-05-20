@@ -1,4 +1,4 @@
-> _[[Home]]_ / _[[Data]]_ / _[[Linq]]_
+> _[[Home]]_ / _[[Data]]_ / _[Linq](Data.Linq)_
 
 ### High Level Vision, Global Architecture Strategy & Concept Model Design
 
