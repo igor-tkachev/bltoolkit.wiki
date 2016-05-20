@@ -1,4 +1,4 @@
-> [[Home]] / [[Mapping]]
+> _[[Home]]_ / _[[Mapping]]_
 
 Note that the mapper tries to convert the source values to their destination types.
 
