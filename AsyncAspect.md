@@ -1,3 +1,5 @@
+> _[[Home]]_ / _[[Aspects]]_
+
 This aspect simplifies asynchronous operations. Note the AsyncAspect is not compatible with other type builders that generate a method body. If you apply them along with the AsyncAspect to an abstract method, they will be igored. 
 
 AsyncAspect.cs
@@ -137,5 +139,3 @@ public sealed class AsyncTestObject : HowTo.Aspects.AsyncAspectTest.AsyncTestObj
     }
 }
 ```
-
-> _[[Home]]_ / _[[Aspect]]_
