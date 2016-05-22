@@ -16,3 +16,5 @@ Use this [demo project](https://github.com/igor-tkachev/bltoolkit/tree/master/De
 * [BLToolkit Linq Extensions](Data.Linq.Extensions)
 
 * [Silverlight support](Data.Linq.Silverlight)
+
+* [T4 templates for data model generating](Data.Linq.T4Template)
