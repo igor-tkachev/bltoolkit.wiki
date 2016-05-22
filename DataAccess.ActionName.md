@@ -1,6 +1,6 @@
 > _[[Home]]_ / _[[DataAccess]]_
 
-**ActionName** is a logical name of an operation. By default a method name is an action name, but **ActionNameAttribute** allows overriding this behavior. Actual stored procedure name will be built depending on naming convention which is defined in the [GetDefaultSpName](DataAccess.Introduction) method.
+**ActionName** is a logical name of an operation. By default a method name is an action name, but **ActionNameAttribute** allows overriding this behavior. Actual stored procedure name will be built depending on naming convention which is defined in the [GetDefaultSpName](DataAccess.Introduction#method-getdefaultspname) method.
 
 ActionName.cs
 
